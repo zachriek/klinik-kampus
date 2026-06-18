@@ -1,6 +1,6 @@
 # Campus Clinic 🏥
 
-**Sistem Antrian dan Reservasi Klinik Kampus** berbasis web & mobile dengan arsitektur modern yang memisahkan **Backend (Laravel)**, **Frontend (React)**, dan **Mobile (Flutter)**. Sistem ini disusun sebagai tugas akhir mata kuliah **Web Framework** oleh **Kelompok 1 Ganjil**.
+**Sistem Antrian dan Reservasi Klinik Kampus** berbasis web & mobile dengan arsitektur modern yang memisahkan **Backend (Laravel)**, **Frontend (React)**, dan **Mobile (Flutter)**.
 
 ---
 
@@ -451,12 +451,6 @@ Instans production yang sedang berjalan:
 | Frontend Web | `https://klinik-fe-blush.vercel.app` |
 
 Frontend di-deploy ke **Vercel** dengan konfigurasi rewrite SPA (lihat `frontend/vercel.json`).
-
----
-
-## 👨‍💻 Tim Pengembang
-
-**Kelompok 1 Ganjil** — Tugas Akhir Mata Kuliah Web Framework.
 
 ---
 
